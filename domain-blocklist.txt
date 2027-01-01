@@ -11,7 +11,7 @@ score808cc.com
 playaindg12.xyz
 *.playaindg12.xyz
 makethisdaygood.com
-*makethisdaygood.com
+*.makethisdaygood.com
 shopislot-maxwin.xyz
-*shopislot-maxwin.xyz
+*.shopislot-maxwin.xyz
 
