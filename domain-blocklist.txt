@@ -10,3 +10,5 @@ score808cc.com
 *.score808cc.com
 playaindg12.xyz
 *.playaindg12.xyz
+makethisdaygood.com
+*makethisdaygood.com
